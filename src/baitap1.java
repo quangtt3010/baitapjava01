@@ -28,7 +28,7 @@ public class baitap1 {
         System.out.println("name : " + sp1 + " - so luong : " + so1 + " - gia : " + gia1);
         System.out.println("name : " + sp2 + " - so luong : " + so2 + " - gia : " + gia2);
         System.out.println("name : " + sp3 + " - so luong : " + so3 + " - gia : " + gia3);
-        System.out.println(tong);
+        System.out.println("tong = " + tong);
     }
 }
 
